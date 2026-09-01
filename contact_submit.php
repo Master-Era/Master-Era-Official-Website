@@ -113,7 +113,10 @@ try {
 
 
         // Email content
-        $mail->isHTML(true);
+        // Email content
+$mail->CharSet = 'UTF-8';
+$mail->Encoding = 'base64';
+$mail->isHTML(true);
 
         $mail->Subject = 'New Contact Form Submission - Master Era';
 
