@@ -127,8 +127,8 @@
             <div class="info-card">
                 <i class="fas fa-phone"></i>
                 <h3>Phone</h3>
-                <a href="tel:+91 7046674228">
-                +91 7046674228
+                <a href="tel:+91 9574118526">
+                +91 9574118526
                 </a>
             </div>
 
@@ -145,7 +145,7 @@
                 <i class="fas fa-clock"></i>
                 <h3>Timings</h3>
                 <p>Monday - Saturday</p>
-                <p>10:00 AM - 8:00 PM</p>
+                <p>10:00 AM - 6:00 PM</p>
             </div>
 
             <div class="info-card">
@@ -154,7 +154,7 @@
                 <p>Within 4-8 Business Hours</p>
             </div>
 
-            <a href="https://wa.me/917046674228" class="whatsapp-btn" target="_blank">
+            <a href="https://wa.me/919574118526" class="whatsapp-btn" target="_blank">
     <i class="fab fa-whatsapp"></i>
     Chat On WhatsApp
 </a>

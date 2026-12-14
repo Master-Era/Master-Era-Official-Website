@@ -42,7 +42,7 @@
                 </a>
 
                 <a
-                    href="https://wa.me/917046674228"
+                    href="https://wa.me/919574118526"
                     aria-label="WhatsApp"
                     target="_blank"
                     rel="noopener"
@@ -170,13 +170,13 @@
 
 
             <a
-                href="tel:+917046674228"
+                href="tel:+919574118526"
                 class="contact-item"
             >
                 <i class="fa-solid fa-phone"></i>
 
                 <span>
-                    +91 7046674228
+                    +91 9574118526
                 </span>
             </a>
 
